@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- لوحة النهار (Light Mode): أبيض ثلجي نقي مع تركواز سيان وزمردي وكهرماني -->
+    <color name="brand_primary">#0891B2</color>
+    <color name="brand_primary_dark">#0E7490</color>
+    <color name="brand_primary_soft">#ECFEFF</color>
+    <color name="brand_emerald">#059669</color>
+    <color name="brand_emerald_soft">#D1FAE5</color>
+    <color name="brand_amber">#D97706</color>
+    <color name="brand_amber_soft">#FEF3C7</color>
+
+    <color name="bg_page">#F3F6F9</color>
+    <color name="bg_surface">#FFFFFF</color>
+    <color name="bg_elevated">#F8FAFC</color>
+    <color name="bg_drawer">#FFFFFF</color>
+    <color name="bg_hero_start">#064E3B</color>
+    <color name="bg_hero_end">#0E7490</color>
+
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_muted">#64748B</color>
+    <color name="text_on_brand">#FFFFFF</color>
+
+    <color name="border_subtle">#E2E8F0</color>
+    <color name="chip_unselected_bg">#E2E8F0</color>
+    <color name="chip_unselected_text">#334155</color>
+    <color name="chip_selected_bg">#0891B2</color>
+    <color name="chip_selected_text">#FFFFFF</color>
+
+    <color name="danger_red">#DC2626</color>
+    <color name="danger_soft">#FEE2E2</color>
+    <color name="status_bar_color">#064E3B</color>
+</resources>

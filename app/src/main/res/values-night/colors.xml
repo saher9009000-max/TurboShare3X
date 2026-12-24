@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- لوحة الوضع الليلي (Dark Mode): كربوني عميق مع سيان كهربائي وزمردي وكهرماني (بدون أي بنفسجي) -->
+    <color name="brand_primary">#22D3EE</color>
+    <color name="brand_primary_dark">#06B6D4</color>
+    <color name="brand_primary_soft">#122B36</color>
+    <color name="brand_emerald">#34D399</color>
+    <color name="brand_emerald_soft">#0E2E24</color>
+    <color name="brand_amber">#FBBF24</color>
+    <color name="brand_amber_soft">#2E2310</color>
+
+    <color name="bg_page">#0B0F14</color>
+    <color name="bg_surface">#131A22</color>
+    <color name="bg_elevated">#1A2430</color>
+    <color name="bg_drawer">#10161D</color>
+    <color name="bg_hero_start">#092822</color>
+    <color name="bg_hero_end">#0C3342</color>
+
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_muted">#64748B</color>
+    <color name="text_on_brand">#061318</color>
+
+    <color name="border_subtle">#22303F</color>
+    <color name="chip_unselected_bg">#1A2430</color>
+    <color name="chip_unselected_text">#CBD5E1</color>
+    <color name="chip_selected_bg">#22D3EE</color>
+    <color name="chip_selected_text">#061318</color>
+
+    <color name="danger_red">#F87171</color>
+    <color name="danger_soft">#311518</color>
+    <color name="status_bar_color">#080B0F</color>
+</resources>

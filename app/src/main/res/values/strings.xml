@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">توربو شير 3X</string>
+    <string name="app_tagline">نقل فائق السرعة بـ 8 قنوات متوازية Zero-Copy</string>
+    <string name="nav_open">فتح القائمة الجانبية</string>
+    <string name="nav_close">إغلاق القائمة الجانبية</string>
+</resources>
